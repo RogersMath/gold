@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Using Artificial Intelligence to Streamline Workflows</title>
+
+  <!-- Accessibility & SEO -->
+  <meta name="description" content="A practical guide to using artificial intelligence to streamline workflows, reduce mechanical work, and increase time spent on high-value tasks." />
+  <meta name="color-scheme" content="light" />
+
+  <style>
+    /* ===============================
+       ROOT VARIABLES (AAA CONTRAST)
+       =============================== */
+    :root {
+      --color-bg: #f8fafc;
+      --color-surface: #ffffff;
+      --color-text-primary: #0f172a; /* Very dark blue-gray */
+      --color-text-secondary: #1e293b;
+      --color-border: #cbd5e1;
+
+      --color-accent-start: #2563eb;
+      --color-accent-end: #1e40af;
+      --color-accent-text: #ffffff;
+
+      --focus-outline: 3px solid #1d4ed8;
+    }
+
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* ===============================
+       GLOBAL RESET & BASE STYLES
+       =============================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--color-bg);
+      color: var(--color-text-primary);
+      line-height: 1.7;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible {
+      outline: var(--focus-outline);
+      outline-offset: 2px;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    .skip-link:focus {
+      position: static;
+      width: auto;
+      height: auto;
+      padding: 0.75rem 1rem;
+      background: #e0e7ff;
+      color: #020617;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    /* ===============================
+       LAYOUT
+       =============================== */
+    header {
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    main {
+      background: var(--color-surface);
+      margin: 2rem auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    section + section {
+      margin-top: 3rem;
+    }
+
+    /* ===============================
+       TYPOGRAPHY
+       =============================== */
+    h1,
+    h2,
+    h3 {
+      line-height: 1.3;
+      color: #020617;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.75rem;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-top: 0;
+      max-width: 70ch;
+    }
+
+    ul {
+      max-width: 70ch;
+    }
+
+    li + li {
+      margin-top: 0.5rem;
+    }
+
+    /* ===============================
+       BUTTONS
+       =============================== */
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      border: none;
+      text-align: center;
+      cursor: pointer;
+      background: linear-gradient(
+        135deg,
+        var(--color-accent-start),
+        var(--color-accent-end)
+      );
+      color: var(--color-accent-text);
+      text-decoration: none;
+    }
+
+    .button:hover {
+      filter: brightness(1.05);
+    }
+
+    .button:focus-visible {
+      outline: var(--focus-outline);
+      outline-offset: 3px;
+    }
+
+    /* ===============================
+       CARD SECTIONS
+       =============================== */
+    .card {
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      background: #fdfefe;
+    }
+
+    .card + .card {
+      margin-top: 1.5rem;
+    }
+
+    /* ===============================
+       FOOTER
+       =============================== */
+    footer {
+      border-top: 1px solid var(--color-border);
+      background: var(--color-surface);
+      font-size: 0.9rem;
+      color: var(--color-text-secondary);
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <h1>Using Artificial Intelligence to Streamline Workflows</h1>
+      <p>
+        A practical guide to reclaiming time, reducing mechanical work, and
+        focusing on what creates real value in your role—regardless of industry.
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" role="main">
+    <section aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">The Core Purpose of AI at Work</h2>
+      <p>
+        Artificial intelligence is not most valuable when it replaces human
+        judgment—it shines when it absorbs repetitive, mechanical, and
+        low‑variation tasks that consume attention without producing insight.
+      </p>
+      <p>
+        The goal is not to “do more work,” but to <strong>shift human effort
+        upward</strong>: toward analysis, creativity, strategy, empathy, and
+        decision‑making.
+      </p>
+    </section>
+
+    <section aria-labelledby="principles-heading">
+      <h2 id="principles-heading">Universal Principles for Using AI Effectively</h2>
+
+      <div class="card">
+        <h3>1. Automate What Is Predictable</h3>
+        <p>
+          Tasks that follow clear rules, templates, or patterns are ideal
+          candidates for AI support.
+        </p>
+        <ul>
+          <li>Drafting first versions of documents</li>
+          <li>Summarizing long or repetitive information</li>
+          <li>Reformatting or reorganizing existing content</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>2. Keep Humans in the Decision Loop</h3>
+        <p>
+          AI should propose, not dispose. Final judgment—especially when
+          outcomes affect people, money, or trust—belongs to humans.
+        </p>
+        <p>
+          Treat AI output as a strong starting point, not an unquestionable
+          answer.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>3. Use AI as a Thought Partner</h3>
+        <p>
+          Beyond automation, AI can help expand thinking by offering alternate
+          perspectives, identifying risks, or revealing blind spots.
+        </p>
+        <ul>
+          <li>Pressure‑testing ideas</li>
+          <li>Generating counterarguments</li>
+          <li>Exploring “what‑if” scenarios</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="time-heading">
+      <h2 id="time-heading">Reclaiming Time for High‑Value Work</h2>
+      <p>
+        When AI absorbs mechanical effort, the reclaimed time should be
+        intentionally reinvested. Without intention, efficiency gains disappear
+        into new busywork.
+      </p>
+
+      <div class="card">
+        <h3>High‑Value Activities to Prioritize</h3>
+        <ul>
+          <li>Strategic planning and long‑term thinking</li>
+          <li>Stakeholder communication and relationship‑building</li>
+          <li>Quality improvement and innovation</li>
+          <li>Learning and skill development</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="governance-heading">
+      <h2 id="governance-heading">Responsible and Sustainable AI Use</h2>
+      <p>
+        To create trust and longevity, AI use should be transparent, ethical,
+        and well‑governed.
+      </p>
+
+      <div class="card">
+        <ul>
+          <li>Clearly label AI‑assisted work when appropriate</li>
+          <li>Review outputs for bias, inaccuracies, and tone</li>
+          <li>Protect confidential and sensitive information</li>
+          <li>Continuously evaluate whether AI is helping—or hindering—quality</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="start-heading">
+      <h2 id="start-heading">Getting Started</h2>
+      <p>
+        Begin small. Identify one recurring task that feels more mechanical than
+        meaningful, and experiment with AI support for that task alone.
+      </p>
+      <p>
+        The most successful AI adoption strategies grow organically—driven by
+        real efficiency gains, not novelty.
+      </p>
+
+      <a
+        href="#"
+        class="button"
+        role="button"
+        aria-label="Start exploring artificial intelligence for your workflows"
+      >
+        Start Exploring AI‑Assisted Workflows
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        © 2026 — This document is designed as a general educational resource and
+        supports WCAG 2.1 accessibility guidelines.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
